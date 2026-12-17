@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<app version="1">
+  <name>Boxeo Wii</name>
+  <coder>Tu nombre</coder>
+  <version>0.1</version>
+  <release_date>20261217000000</release_date>
+  <short_description>Boxeo con dos Wii Remote</short_description>
+  <long_description>Prueba de golpes: Wii Remote 1 = mano derecha, Wii Remote 2 = mano izquierda.</long_description>
+</app>
