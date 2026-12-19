@@ -1,21 +1,28 @@
+[Uploading README.md…]()
 # Boxeo Wii (homebrew)
 
-Etapa 1: prueba de golpes con dos Wii Remote.
+Etapa 2: sala de practica con rival, golpes y esquivas.
 - Wii Remote 1 = mano derecha
 - Wii Remote 2 = mano izquierda
 
 ## Compilar con GitHub
-1. Crea un repositorio nuevo en GitHub y sube todo el contenido de esta carpeta
-   (incluida la carpeta oculta `.github`).
-2. Ve a la pestaña **Actions**. Se compila solo en cada subida.
-3. Cuando termine (marca verde), entra a la ejecución y descarga el artefacto **boxeo-wii**.
+1. Sube todo el contenido de esta carpeta a un repositorio (incluida la carpeta oculta `.github`).
+2. Pestaña **Actions**: se compila solo en cada subida.
+3. Descarga el artefacto **boxeo-wii**.
 
 ## Instalar en la Wii
-1. Descomprime el artefacto: te queda una carpeta `apps/boxeo/`.
-2. Copia `apps` a la raiz de tu tarjeta SD (se mezcla con tu carpeta `apps` existente).
-3. Abre el Homebrew Channel y ejecuta "Boxeo Wii".
+Copia la carpeta `apps` del artefacto a la raiz de la SD y abre "Boxeo Wii" desde el Homebrew Channel.
 
-## Agarre libre y calibracion
-Puedes sostener cada control como quieras. Al abrir el programa, cada mano pide
-2 golpes de cada tipo (recto, gancho, uppercut) para aprender el movimiento.
-Con el boton 1 de un control recalibras esa mano. Una vez calibrado, mantene el mismo agarre.
+## Como se juega
+1. **Calibracion de golpes:** cada mano da 2 rectos, 2 ganchos y 2 uppercuts. Agarra el control como quieras.
+2. **Calibracion de esquivas:** con los dos controles en las manos, mueve el cuerpo rapido a la izquierda, a la derecha y agachate (2 veces cada uno).
+3. **Practica:** el rival avisa su ataque (guante amarillo + texto). Esquivalo en la direccion correcta antes de que llegue.
+   Si le pegas mientras prepara el ataque, haces CONTRAGOLPE (mas dano y le cancelas el ataque).
+
+## Botones (control 1)
+- D-pad Arriba/Abajo: menos / mas sensibilidad de golpes
+- D-pad Izquierda/Derecha: mas / menos sensibilidad de esquivas
+- 1 (en cada control): recalibrar golpes de esa mano
+- 2: recalibrar esquivas
+- A (en calibracion de esquivas): saltarla
+- HOME: salir
